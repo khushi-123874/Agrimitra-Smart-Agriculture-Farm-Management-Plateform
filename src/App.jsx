@@ -4,7 +4,7 @@ import ScrollToTop from "./components/ScrollToTop";
 import Navbar from "./components/Navbar";  
 import Footer from "./components/Footer"; 
 import Home from "./pages/Home";
-import Weather from "./pages/weather";
+import Weather from "./pages/Weather";
 import Mandi from "./pages/mandi";
 import Schemes from "./pages/Schemes";
 import About from "./pages/About";
